@@ -1,7 +1,7 @@
 # PlayTab PS1 discs
 
 Disc images for the PlayTab PS1 site, one folder per game named with its initials.
-Each disc is a CHD (`chdman createcd`, same disc once extracted) cut into 8 MiB pieces (`chd/00000.bin`, `00001.bin`, â€¦)
+Each disc is a CHD (`chdman createcd`, same disc once extracted) cut into 8 MiB pieces (`chd/00000.bin`, `00001.bin`, …)
 with `chd/disc.json` (`name`, `size`, `piece`, `pieces`); the page streams it by 1 MB ranges while playing, never whole.
 `cover.jpg` is the game's box art, taken from its IGDB entry (PlayStation game only).
 
@@ -17,3 +17,5 @@ with `chd/disc.json` (`name`, `size`, `piece`, `pieces`); the page streams it by
 | `TR/` | Tomb Raider (Europe) | SLES_00024 |
 | `DC/` | Dino Crisis (Europe) | SLES_02207 |
 | `YFM/` | Yu-Gi-Oh! Forbidden Memories (Europe) | SLES_03947 |
+| `FRW/` | FIFA - Road to World Cup 98 (Europe) | SLES_00914 |
+| `GTA/` | Grand Theft Auto (Europe) | SLES_00032 |
